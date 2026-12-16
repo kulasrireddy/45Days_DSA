@@ -1,16 +1,16 @@
 # #Rotate an array with k positions
-# nums = list(map(int, input().split()))
-# k = int(input())
+nums = list(map(int, input().split()))
+k = int(input())
 
-# if nums:
-#     k = k % len(nums)
-#     first = nums[-k:] if k else []
-#     last = nums[:-k] if k else nums
-#     res = first + last
-# else:
-#     res = []
+if nums:
+    k = k % len(nums)
+    first = nums[-k:] if k else []
+    last = nums[:-k] if k else nums
+    res = first + last
+else:
+    res = []
 
-# print(res)
+print(res)
 
 #Check if Two Arrays Are Equal
 nums1 = list(map(int, input().split()))
